@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ともさんの住宅ローン控除 確認ノート</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23d8ecff'/%3E%3Cpath d='M12 32 32 15l20 17v18H38V38H26v12H12z' fill='%2315324a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">住宅ローン控除 確認ノート</a>
+    <nav class="top-nav" aria-label="主要メニュー">
+      <a href="#overview">全体像</a>
+      <a href="#check">確認情報</a>
+      <a href="#simulator">シミュレーター</a>
+      <a href="#documents">必要書類</a>
+      <a href="#questions">質問集</a>
+    </nav>
+  </header>
+
+  <aside class="toc" aria-label="固定の目次">
+    <strong>目次</strong>
+    <a href="#summary">結論</a>
+    <a href="#basics">制度</a>
+    <a href="#check">確認情報</a>
+    <a href="#childcare">育休</a>
+    <a href="#pair-loan">ペアローン</a>
+    <a href="#simulator">計算目安</a>
+    <a href="#first-year">初年度</a>
+    <a href="#documents">書類</a>
+    <a href="#todo">ToDo</a>
+  </aside>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">2026年入居・中古マンション・双子育児・育休・夫婦のローン名義を一緒に確認</p>
+        <h1>ともさんの住宅ローン控除、まず「集める情報」から整理しよう。</h1>
+        <p class="lead">住宅ローン控除は、家を買った人の税金を軽くする制度です。でも、ともさんの場合は、中古マンション・2026年入居・双子育児・育休・夫婦のローン名義が関係します。だから大事なのは、「制度を丸暗記すること」ではなく、「自分が確認すべき情報を集めること」です。</p>
+        <div class="button-row">
+          <a class="button primary" href="#overview">まず全体像を見る</a>
+          <a class="button" href="#check">自分の必要情報を確認する</a>
+          <a class="button" href="#documents">必要書類を見る</a>
+          <a class="button" href="#simulator">簡易シミュレーターを使う</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/generated/overview-tax-lightens.png" alt="住宅ローン控除で税金が軽くなる全体像のイラスト">
+      </figure>
+    </section>
+
+    <section id="summary" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">最初の結論</p>
+        <h2>ともさんの場合、まず確認すること</h2>
+      </div>
+      <ol class="cards two conclusion-list">
+        <li>2026年入居として扱われるか</li>
+        <li>中古マンションとしての条件を満たすか</li>
+        <li>登記床面積が条件を満たすか</li>
+        <li>耐震基準や住宅性能の扱いはどうか</li>
+        <li>ローン名義は単独か、ペアローンか</li>
+        <li>夫婦それぞれの年末ローン残高はいくらか</li>
+        <li>夫婦それぞれの所得税・住民税はいくらか</li>
+        <li>育休により、その年の税額がどれくらい減るか</li>
+        <li>初年度の確定申告をいつやるか</li>
+        <li>必要書類が揃っているか</li>
+      </ol>
+      <div class="notice">
+        <strong>このサイトの立ち位置</strong>
+        <p>税務判断を代行するものではありません。最後は国税庁、国土交通省、税務署、勤務先、金融機関、必要に応じて税理士に確認します。</p>
+      </div>
+    </section>
+
+    <section id="basics" class="section split">
+      <div>
+        <p class="eyebrow">やさしく言うと</p>
+        <h2>住宅ローン控除とは？</h2>
+        <p>住宅ローン控除は、住宅ローンを使って家を買った人が、一定の条件を満たすと所得税を軽くできる制度です。所得税で引ききれないときは、一定の範囲で翌年の住民税から引けることがあります。</p>
+        <p>大事なのは「ローンを払った分がそのまま戻る」ではないことです。年末ローン残高などから計算した金額を、払う税金から引く仕組みです。</p>
+      </div>
+      <div class="simple-diagram">
+        <span>年末ローン残高</span>
+        <b>×</b>
+        <span>控除率</span>
+        <b>=</b>
+        <span>理論上の控除額</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>まず押さえる3つのこと</h2>
+      <div class="cards three">
+        <article><h3>1. 対象になる家か</h3><p>中古マンションは、登記床面積、耐震基準、住宅性能などを確認します。</p></article>
+        <article><h3>2. 誰のローンか</h3><p>単独ローン、ペアローン、連帯債務で、控除を見る人と金額が変わります。</p></article>
+        <article><h3>3. 税金があるか</h3><p>育休中は所得税が少なくなることがあるため、控除を使い切れるかを見ます。</p></article>
+      </div>
+    </section>
+
+    <section id="overview" class="section media-section">
+      <div>
+        <h2>住宅ローン控除の全体図</h2>
+        <p>家、銀行、税務署、勤務先がつながります。ともさんは「家の条件」「ローン残高」「夫婦それぞれの税額」「提出書類」をそろえて確認します。</p>
+      </div>
+      <img src="assets/generated/overview-tax-lightens.png" alt="住宅ローン控除の全体像">
+    </section>
+
+    <section id="check" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">入力できるチェックシート</p>
+        <h2>ともさんが確認すべき情報</h2>
+      </div>
+      <div class="check-grid">
+        <fieldset>
+          <legend>物件情報</legend>
+          <label><input type="checkbox" data-save-check> 物件種別：中古マンション</label>
+          <label><input type="checkbox" data-save-check> 売買契約日</label>
+          <label><input type="checkbox" data-save-check> 引渡日</label>
+          <label><input type="checkbox" data-save-check> 入居日</label>
+          <label><input type="checkbox" data-save-check> 住民票異動日</label>
+          <label><input type="checkbox" data-save-check> 登記床面積</label>
+          <label><input type="checkbox" data-save-check> 築年月</label>
+          <label><input type="checkbox" data-save-check> 耐震基準を満たすか</label>
+          <label><input type="checkbox" data-save-check> 住宅性能・省エネ性能を証明する書類があるか</label>
+          <label><input type="checkbox" data-save-check> リフォーム・増改築費用をローンに含めたか</label>
+          <label><input type="checkbox" data-save-check> 補助金を受けているか</label>
+        </fieldset>
+        <fieldset>
+          <legend>ローン情報</legend>
+          <label><input type="checkbox" data-save-check> 金融機関名</label>
+          <label><input type="checkbox" data-save-check> ローン契約日</label>
+          <label><input type="checkbox" data-save-check> 返済期間</label>
+          <label><input type="checkbox" data-save-check> 年末ローン残高</label>
+          <label><input type="checkbox" data-save-check> 住宅ローン控除用の年末残高証明書</label>
+          <label><input type="checkbox" data-save-check> 単独ローンか</label>
+          <label><input type="checkbox" data-save-check> ペアローンか</label>
+          <label><input type="checkbox" data-save-check> 連帯債務か</label>
+          <label><input type="checkbox" data-save-check> 夫婦それぞれの借入額</label>
+          <label><input type="checkbox" data-save-check> 夫婦それぞれの持分割合</label>
+        </fieldset>
+        <fieldset>
+          <legend>収入・税額情報</legend>
+          <label><input type="checkbox" data-save-check> ともさんの源泉徴収票</label>
+          <label><input type="checkbox" data-save-check> 妻の源泉徴収票</label>
+          <label><input type="checkbox" data-save-check> ともさんの所得税額</label>
+          <label><input type="checkbox" data-save-check> 妻の所得税額</label>
+          <label><input type="checkbox" data-save-check> ともさんの住民税額</label>
+          <label><input type="checkbox" data-save-check> 妻の住民税額</label>
+          <label><input type="checkbox" data-save-check> 育休による収入減少の影響</label>
+          <label><input type="checkbox" data-save-check> 育児休業給付金は課税対象かどうかの確認</label>
+        </fieldset>
+        <fieldset>
+          <legend>家族・制度区分</legend>
+          <label><input type="checkbox" data-save-check> 子育て世帯に該当するか</label>
+          <label><input type="checkbox" data-save-check> 若者夫婦世帯に該当するか</label>
+          <label><input type="checkbox" data-save-check> 2026年入居の制度に該当するか</label>
+          <label><input type="checkbox" data-save-check> 既存住宅向けの措置を確認したか</label>
+          <label><input type="checkbox" data-save-check> 住宅性能による借入限度額の違いを確認したか</label>
+        </fieldset>
+      </div>
+      <figure class="wide-image"><img src="assets/generated/tomo-check-map.png" alt="ともさん専用チェックマップ"></figure>
+    </section>
+
+    <section id="used-condo" class="section">
+      <h2>中古マンション購入で見るポイント</h2>
+      <div class="cards two">
+        <article><h3>新築と確認項目が違う</h3><p>中古マンションでは、築年月、耐震基準、登記床面積、住宅性能・省エネ性能の証明書類が特に大切です。</p></article>
+        <article><h3>書類で確認する</h3><p>売買契約書、登記事項証明書、重要事項説明書、残高証明書、性能証明の有無を見ます。</p></article>
+        <article><h3>リフォーム費用は要確認</h3><p>ローンに含めた費用が控除対象になるかは、工事内容や書類で確認が必要です。</p></article>
+        <article><h3>性能区分で差が出ることがある</h3><p>住宅性能によって借入限度額や控除期間が変わる可能性があります。証明できるかが重要です。</p></article>
+      </div>
+    </section>
+
+    <section id="childcare" class="section">
+      <h2>子育て世帯・若者夫婦世帯の確認ポイント</h2>
+      <p>ともさん家族は2026年4月2日に双子が誕生しているため、子育て世帯として扱われる可能性を確認します。ただし、上乗せや対象年は制度改正で変わるため、2026年入居としての最新条件を国土交通省・税務署で確認します。</p>
+      <figure class="wide-image"><img src="assets/generated/childcare-reminder.png" alt="双子育児中の書類整理の注意イラスト"></figure>
+      <h2>育休中に注意するポイント</h2>
+      <p>住宅ローン控除は「税金を軽くする制度」です。育休で給与が減ると、所得税が少なくなり、控除を使い切れない可能性があります。育児休業給付金は通常の給与とは扱いが違うため、源泉徴収票や住民税決定通知で税額への影響を見ます。</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>状況</th><th>起きること</th><th>ともさんが確認すること</th></tr></thead>
+          <tbody>
+            <tr><td>育休で給与が減る</td><td>所得税が少なくなる可能性</td><td>源泉徴収票・住民税決定通知を確認</td></tr>
+            <tr><td>控除額が税額より大きい</td><td>控除しきれない可能性</td><td>所得税・住民税の上限を確認</td></tr>
+            <tr><td>ペアローン</td><td>夫婦それぞれで判定</td><td>借入額・持分・税額を分けて確認</td></tr>
+            <tr><td>初年度</td><td>確定申告が必要</td><td>書類と申告時期を確認</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="pair-loan" class="section">
+      <h2>ペアローン・夫婦それぞれの確認ポイント</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ローン形態</th><th>控除の考え方</th><th>注意点</th></tr></thead>
+          <tbody>
+            <tr><td>単独ローン</td><td>借りた本人が控除を受ける</td><td>配偶者は原則使えない</td></tr>
+            <tr><td>ペアローン</td><td>夫婦それぞれが自分の借入分で確認</td><td>夫婦別に残高・税額・持分を見る</td></tr>
+            <tr><td>連帯債務</td><td>持分や負担割合の確認が重要</td><td>金融機関・税務署に確認が必要</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="notice important">
+        <strong>ともさん向けに強調</strong>
+        <p>夫婦で住宅ローン控除を使えるかは、「夫婦だから自動的に半分ずつ」ではありません。誰が借りているか、持分はどうなっているか、年末残高はいくらか、その人に所得税・住民税があるか、をそれぞれ確認します。</p>
+      </div>
+    </section>
+
+    <section id="calculation" class="section">
+      <h2>控除額の考え方</h2>
+      <div class="formula">
+        <span>年末の住宅ローン残高</span><b>×</b><span>控除率</span><b>=</b><span>理論上の控除額</span>
+      </div>
+      <p><strong>理論上の控除額 ≠ 必ず戻る金額</strong>です。所得税が少ないと控除しきれない、住民税から控除できる額にも上限がある、借入限度額がある、住宅の種類や性能で条件が変わる、入居年で制度が変わる、という理由があります。</p>
+    </section>
+
+    <section id="simulator" class="section simulator">
+      <div class="section-heading">
+        <p class="eyebrow">学習用</p>
+        <h2>簡易シミュレーター</h2>
+      </div>
+      <p class="notice">このシミュレーターは学習用です。実際の住宅ローン控除額を確定するものではありません。最終判断は、国税庁、税務署、勤務先、金融機関、税理士に確認してください。</p>
+      <form id="simForm" class="form-grid">
+        <label>入居年<input name="moveInYear" type="number" value="2026"></label>
+        <label>住宅区分<select name="homeType"><option>中古マンション</option><option>新築</option><option>増改築</option></select></label>
+        <label>住宅性能区分<select name="performance"><option>不明</option><option>長期優良住宅</option><option>ZEH水準省エネ住宅</option><option>省エネ基準適合住宅</option><option>その他</option></select></label>
+        <label>年末ローン残高<input name="balance" type="number" min="0" placeholder="例 35000000"></label>
+        <label>借入限度額<input name="limit" type="number" min="0" placeholder="例 30000000"></label>
+        <label>控除率<input name="rate" type="number" min="0" step="0.001" value="0.007"></label>
+        <label>控除期間<input name="years" type="number" min="1" value="10"></label>
+        <label>ともさんの所得税額<input name="aIncomeTax" type="number" min="0"></label>
+        <label>ともさんの住民税額<input name="aResidentTax" type="number" min="0"></label>
+        <label>妻の所得税額<input name="bIncomeTax" type="number" min="0"></label>
+        <label>妻の住民税額<input name="bResidentTax" type="number" min="0"></label>
+        <label>ローン形態<select name="loanType"><option>不明</option><option>単独ローン</option><option>ペアローン</option><option>連帯債務</option></select></label>
+        <label>ともさん側ローン残高<input name="aBalance" type="number" min="0"></label>
+        <label>妻側ローン残高<input name="bBalance" type="number" min="0"></label>
+        <label>ともさん持分割合<input name="aShare" type="number" min="0" max="100" placeholder="%"></label>
+        <label>妻持分割合<input name="bShare" type="number" min="0" max="100" placeholder="%"></label>
+      </form>
+      <div id="simResult" class="result" aria-live="polite"></div>
+    </section>
+
+    <section id="first-year" class="section media-section">
+      <div>
+        <h2>初年度の確定申告</h2>
+        <ol class="steps">
+          <li><strong>STEP 1</strong> 必要書類を集める</li>
+          <li><strong>STEP 2</strong> 住宅ローン控除の計算明細書を作る</li>
+          <li><strong>STEP 3</strong> 確定申告書を作る</li>
+          <li><strong>STEP 4</strong> e-Taxまたは税務署で提出する</li>
+          <li><strong>STEP 5</strong> 還付や税額軽減を確認する</li>
+        </ol>
+        <p>育児と引っ越しで忙しい時期なので、売買契約書、登記事項証明書、源泉徴収票、年末残高証明書を早めに1つのフォルダへまとめます。夫婦でローンを組んでいる場合、それぞれで申告が必要になる可能性があります。</p>
+      </div>
+      <img src="assets/generated/first-year-filing-flow.png" alt="初年度の確定申告フロー図">
+    </section>
+
+    <section id="second-year" class="section media-section">
+      <div>
+        <h2>2年目以降の年末調整</h2>
+        <p>会社員の場合、2年目以降は年末調整で手続きできることが多いです。税務署から届く住宅ローン控除関係の書類と、金融機関から届く年末残高証明書を勤務先に提出します。育休中で年末調整の扱いが通常と違う場合は、勤務先に提出期限と必要書類を確認します。</p>
+      </div>
+      <img src="assets/generated/year-end-adjustment-flow.png" alt="2年目以降の年末調整フロー図">
+    </section>
+
+    <section id="documents" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">なくさないリスト</p>
+        <h2>必要書類チェックリスト</h2>
+      </div>
+      <div class="check-grid printable" id="print-documents">
+        <fieldset><legend>共通</legend>
+          <label><input type="checkbox" data-save-check> 源泉徴収票</label>
+          <label><input type="checkbox" data-save-check> 本人確認書類</label>
+          <label><input type="checkbox" data-save-check> 住宅ローンの年末残高証明書</label>
+          <label><input type="checkbox" data-save-check> 登記事項証明書</label>
+          <label><input type="checkbox" data-save-check> 売買契約書の写し</label>
+          <label><input type="checkbox" data-save-check> 住宅借入金等特別控除額の計算明細書</label>
+          <label><input type="checkbox" data-save-check> 確定申告書</label>
+        </fieldset>
+        <fieldset><legend>中古マンションで追加確認</legend>
+          <label><input type="checkbox" data-save-check> 築年月がわかる資料</label>
+          <label><input type="checkbox" data-save-check> 耐震基準を確認できる資料</label>
+          <label><input type="checkbox" data-save-check> 住宅性能を証明する書類</label>
+          <label><input type="checkbox" data-save-check> 省エネ性能を証明する書類</label>
+          <label><input type="checkbox" data-save-check> 管理規約や重要事項説明書</label>
+          <label><input type="checkbox" data-save-check> 登記床面積がわかる資料</label>
+        </fieldset>
+        <fieldset><legend>ペアローン・夫婦で確認</legend>
+          <label><input type="checkbox" data-save-check> ともさん側の年末残高証明書</label>
+          <label><input type="checkbox" data-save-check> 妻側の年末残高証明書</label>
+          <label><input type="checkbox" data-save-check> ともさん側の源泉徴収票</label>
+          <label><input type="checkbox" data-save-check> 妻側の源泉徴収票</label>
+          <label><input type="checkbox" data-save-check> 持分割合がわかる登記情報</label>
+          <label><input type="checkbox" data-save-check> 金銭消費貸借契約書</label>
+          <label><input type="checkbox" data-save-check> 夫婦それぞれの借入額</label>
+        </fieldset>
+        <fieldset><legend>育休中に確認</legend>
+          <label><input type="checkbox" data-save-check> 育休中の給与明細</label>
+          <label><input type="checkbox" data-save-check> 源泉徴収票</label>
+          <label><input type="checkbox" data-save-check> 住民税決定通知書</label>
+          <label><input type="checkbox" data-save-check> 勤務先の年末調整案内</label>
+          <label><input type="checkbox" data-save-check> 育児休業給付金の扱い</label>
+          <label><input type="checkbox" data-save-check> 2026年・2027年の収入見込み</label>
+        </fieldset>
+      </div>
+      <button class="button print-button" type="button" data-print="print-documents">必要書類チェックリストを印刷</button>
+    </section>
+
+    <section id="sources-map" class="section">
+      <h2>書類をどこから集めるか</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>書類</th><th>どこから入手するか</th><th>ともさんの確認ポイント</th></tr></thead>
+          <tbody>
+            <tr><td>年末残高証明書</td><td>金融機関</td><td>夫婦それぞれ届くか確認</td></tr>
+            <tr><td>源泉徴収票</td><td>勤務先</td><td>育休中の年収・税額を見る</td></tr>
+            <tr><td>登記事項証明書</td><td>法務局など</td><td>床面積・持分を見る</td></tr>
+            <tr><td>売買契約書</td><td>契約ファイル</td><td>取得日・金額を見る</td></tr>
+            <tr><td>住宅性能証明書類</td><td>不動産会社・売主・施工会社</td><td>中古マンションで対象になるか確認</td></tr>
+            <tr><td>確定申告書</td><td>e-Tax・税務署</td><td>初年度に必要</td></tr>
+            <tr><td>控除申告書</td><td>税務署</td><td>2年目以降に使う</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="misunderstanding" class="section">
+      <h2>よくある勘違い</h2>
+      <div class="cards two">
+        <article><h3>勘違い1</h3><p>住宅ローン控除は、ローン残高の一定割合が必ず現金で戻る制度ではありません。</p></article>
+        <article><h3>勘違い2</h3><p>初年度は年末調整だけでは終わりません。</p></article>
+        <article><h3>勘違い3</h3><p>中古マンションでも対象になる場合がありますが、確認項目があります。</p></article>
+        <article><h3>勘違い4</h3><p>夫婦だから自動的に半分ずつ控除できるわけではありません。</p></article>
+        <article><h3>勘違い5</h3><p>育休中は収入や税額が変わるため、控除を使い切れない可能性があります。</p></article>
+        <article><h3>勘違い6</h3><p>ローン残高が大きければ必ず得とは限りません。</p></article>
+        <article><h3>勘違い7</h3><p>住宅性能の証明書類がないと、有利な区分で扱えない可能性があります。</p></article>
+        <article><h3>勘違い8</h3><p>入居年が違うと制度内容が変わります。</p></article>
+      </div>
+    </section>
+
+    <section id="todo" class="section printable">
+      <h2>ともさん専用ToDo</h2>
+      <div class="todo-list">
+        <label><input type="checkbox" data-save-check> 売買契約書を確認する</label>
+        <label><input type="checkbox" data-save-check> 引渡日を確認する</label>
+        <label><input type="checkbox" data-save-check> 実際の入居日を確認する</label>
+        <label><input type="checkbox" data-save-check> 住民票異動日を確認する</label>
+        <label><input type="checkbox" data-save-check> 登記事項証明書を取得する</label>
+        <label><input type="checkbox" data-save-check> 登記床面積を確認する</label>
+        <label><input type="checkbox" data-save-check> 物件の築年月を確認する</label>
+        <label><input type="checkbox" data-save-check> 耐震基準を満たすか確認する</label>
+        <label><input type="checkbox" data-save-check> 住宅性能・省エネ性能の書類があるか確認する</label>
+        <label><input type="checkbox" data-save-check> 住宅ローンの年末残高証明書を保管する</label>
+        <label><input type="checkbox" data-save-check> ペアローンか単独ローンか確認する</label>
+        <label><input type="checkbox" data-save-check> 夫婦それぞれの借入額を確認する</label>
+        <label><input type="checkbox" data-save-check> 夫婦それぞれの持分割合を確認する</label>
+        <label><input type="checkbox" data-save-check> ともさんの源泉徴収票を保管する</label>
+        <label><input type="checkbox" data-save-check> 妻の源泉徴収票を保管する</label>
+        <label><input type="checkbox" data-save-check> 育休中の所得税・住民税を確認する</label>
+        <label><input type="checkbox" data-save-check> 初年度の確定申告時期を確認する</label>
+        <label><input type="checkbox" data-save-check> e-Taxでできるか確認する</label>
+        <label><input type="checkbox" data-save-check> 税務署に不明点を確認する</label>
+        <label><input type="checkbox" data-save-check> 2年目以降の年末調整書類を保管する</label>
+      </div>
+    </section>
+
+    <section id="questions" class="section">
+      <h2>税務署・勤務先・銀行に確認する質問集</h2>
+      <div class="accordion">
+        <details open><summary>税務署に確認すること</summary><p>中古マンションを2026年に購入・入居した場合、住宅ローン控除の対象になるか確認したいです。確認したい点は、登記床面積の条件、中古住宅としての耐震基準、住宅性能による借入限度額、子育て世帯としての上乗せ対象、ペアローンの場合の夫婦それぞれの申告方法、育休中で所得税が少ない場合の控除の扱い、初年度の必要書類です。</p></details>
+        <details><summary>勤務先に確認すること</summary><p>初年度は確定申告後、2年目以降に年末調整で対応できるか。育休中でも年末調整の提出が必要か。必要書類の提出期限。ペアローンの場合、配偶者側も勤務先で手続きが必要か。源泉徴収票の発行時期。</p></details>
+        <details><summary>金融機関に確認すること</summary><p>年末残高証明書はいつ届くか。ペアローンの場合、夫婦それぞれに証明書が出るか。ローン残高の見方。住宅ローン控除に使える借入として証明される範囲。リフォーム費用を含めた場合の証明書上の扱い。</p></details>
+        <details><summary>不動産会社に確認すること</summary><p>登記床面積、築年月、耐震基準に関する情報、住宅性能・省エネ性能を証明する書類、売買契約書・重要事項説明書の確認箇所、中古マンションとして住宅ローン控除の確認に必要な資料。</p></details>
+      </div>
+      <button class="button print-button" type="button" data-print="questions">質問集を印刷</button>
+    </section>
+
+    <section id="memo" class="section">
+      <h2>ともさん専用メモ</h2>
+      <p>ここに入力した内容は、このブラウザの中だけに保存されます。公開ファイルには書き込まれません。</p>
+      <div class="memo-grid">
+        <label>税務署に持っていく確認メモ<textarea data-memo="taxOffice" rows="6"></textarea></label>
+        <label>勤務先に確認するメモ<textarea data-memo="employer" rows="6"></textarea></label>
+        <label>銀行に確認するメモ<textarea data-memo="bank" rows="6"></textarea></label>
+        <label>不動産会社に確認するメモ<textarea data-memo="estate" rows="6"></textarea></label>
+      </div>
+      <div class="button-row">
+        <button class="button" type="button" id="exportMemo">JSONでエクスポート</button>
+        <label class="button file-button">JSONをインポート<input id="importMemo" type="file" accept="application/json"></label>
+        <button class="button print-button" type="button" data-print="memo">メモを印刷</button>
+      </div>
+      <pre id="exportOutput" class="export-output" aria-live="polite"></pre>
+    </section>
+
+    <section id="official" class="section">
+      <h2>公式情報リンク</h2>
+      <p>住宅ローン控除は制度改正があります。優先順位は、国税庁、国土交通省、e-Tax、税務署、金融機関、不動産会社です。民間サイトはわかりやすさの参考にとどめ、最終根拠にはしません。</p>
+      <ul class="link-list">
+        <li><a href="https://www.nta.go.jp/publication/pamph/koho/kurashi/html/05_1.htm">国税庁：マイホームを持ったとき</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1210.htm">国税庁：マイホームの取得等と所得税の税額控除</a></li>
+        <li><a href="https://www.nta.go.jp/publication/pamph/shotoku/jukari/index.htm">国税庁：年末調整で住宅借入金等特別控除を受ける方向け情報</a></li>
+        <li><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/jutaku/index.htm">国税庁：年末残高調書を用いた方式</a></li>
+        <li><a href="https://www.mlit.go.jp/jutakukentiku/house/shienjigyo_r7-06.html">国土交通省：住宅ローン減税</a></li>
+        <li><a href="https://www.e-tax.nta.go.jp/toiawase/faq/nyuryoku/11.htm">e-Tax：住宅ローン控除の入力</a></li>
+      </ul>
+    </section>
+
+    <section id="disclaimer" class="section disclaimer">
+      <h2>免責事項</h2>
+      <p>このサイトは、ともさんが住宅ローン控除の確認項目を整理するためのローカル学習サイトです。税務判断、適用可否、実際の控除額を確定するものではありません。最新の制度、必要書類、申告方法は、国税庁、国土交通省、税務署、勤務先、金融機関、必要に応じて税理士に確認してください。</p>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="スマホ用の下部ナビ">
+    <a href="#summary">結論</a>
+    <a href="#check">確認</a>
+    <a href="#simulator">計算</a>
+    <a href="#documents">書類</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

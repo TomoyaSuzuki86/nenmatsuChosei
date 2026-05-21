@@ -1,0 +1,6 @@
+private-profile.local.json
+*.local.json
+.DS_Store
+node_modules/
+dist/
+.playwright-mcp/

@@ -1,0 +1,35 @@
+{
+  "family": {
+    "hasChildren": true,
+    "childrenCount": 2,
+    "childBirthYear": 2026
+  },
+  "home": {
+    "propertyType": "中古マンション",
+    "area": "神奈川県内",
+    "purchaseYear": 2026,
+    "moveInYear": 2026,
+    "registeredFloorAreaSqm": null,
+    "buildingAge": null,
+    "seismicStandardConfirmed": null,
+    "energyPerformanceType": "不明"
+  },
+  "loan": {
+    "loanType": "不明",
+    "borrower": "不明",
+    "yearEndBalance": null,
+    "repaymentYears": null,
+    "pairLoan": {
+      "enabled": null,
+      "personA_Balance": null,
+      "personB_Balance": null
+    }
+  },
+  "tax": {
+    "personA_incomeTax": null,
+    "personA_residentTax": null,
+    "personB_incomeTax": null,
+    "personB_residentTax": null,
+    "onChildcareLeave": true
+  }
+}
